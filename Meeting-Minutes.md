@@ -12,6 +12,9 @@ Attendance: Ben, Jordan, Marcus, Steve
 ## Thursday Jan 29
 Attendance: Ben, Tamara, Jordan, Marcus, Steve, Prof, TA
 
+* Met with the prof and TA and asked the questions below
+* TA is able to meet with us Mondays at 5 however we won't be this upcoming Monday as there won't be much project progress between now and then
+
 * **What sort of system do they want?**
  * A system to interact with Slicer open source software to manipulate xrays images and mri dicom images
 * **Do they want use to write an application of some sort of interface to replace mouses?**
