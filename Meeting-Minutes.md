@@ -1,5 +1,6 @@
 1. [Wednesday Jan 21](#M1)
 2. [Thursday Jan 29](#M2)
+2. [Monday Feb 02](#M3)
 
 <a name="M1"></a>
 ## Wednesday Jan 21
@@ -37,3 +38,7 @@ Attendance: Ben, Tamara, Jordan, Marcus, Steve, Prof, TA
  * This is something we can research as well as potential as related questions to the doctors about
 * **What already exists?**
  * We will have access code and results of last years project where they used the kinect
+
+<a name="M3"></a>
+## Monday Feb 02
+Attendance: Ben, Jordan, Marcus, Steve, Tamara
