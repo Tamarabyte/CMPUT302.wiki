@@ -62,11 +62,11 @@ Attendance: Ben, Jordan, Marcus, Steve, Tamara
  * Meet with Peire about slicer software
  * Find out what is the most important functions for slicer
  * Focus on getting some of the functionality
-* **Things to potentially do
+* **Things to potentially do**
  * Slicer overlay (ex. Highlighting what is selected because mouse is hard to see)
 * **Focus on core functionality**
  * There will be other groups so focus on getting on the core functions
-* **Things to break up into groups
+* **Things to break up into groups**
  * Getting Key bindings API**
  * Figuring out arm band actions
  * Putting Key bindings into slicer
