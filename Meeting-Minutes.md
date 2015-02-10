@@ -1,6 +1,7 @@
 1. [Wednesday Jan 21](#M1)
 2. [Thursday Jan 29](#M2)
 2. [Monday Feb 02](#M3)
+3. [Monday Feb 09](#M4)
 
 <a name="M1"></a>
 ## Wednesday Jan 21
@@ -42,3 +43,53 @@ Attendance: Ben, Tamara, Jordan, Marcus, Steve, Prof, TA
 <a name="M3"></a>
 ## Monday Feb 02
 Attendance: Ben, Jordan, Marcus, Steve, Tamara
+
+<a name="M4"></a>
+## Monday Feb 09
+Attendance: Ben, Jordan, Marcus, Steve, Tamara
+
+* **Concerns about armband gestures.**
+ * There is concerns about waving and fist moving. 
+* **Dropping the Kinect**
+ * The arm band has allot of features the Kinect provided with higher accuracy
+ * Future groups may do Kinect when upgrading to new version
+* **4 Parts to project**
+ * Getting input from arm band MYO API
+ * Paraview UI for slicer default UI in python
+ * Windows hot keys
+ * Slicer overlay UI
+* **Things to do for this week**
+ * Meet with Peire about slicer software
+ * Find out what is the most important functions for slicer
+ * Focus on getting some of the functionality
+* **Things to potentially do
+ * Slicer overlay (ex. Highlighting what is selected because mouse is hard to see)
+* **Focus on core functionality**
+ * There will be other groups so focus on getting on the core functions
+* **Things to break up into groups
+ * Getting Key bindings API**
+ * Figuring out arm band actions
+ * Putting Key bindings into slicer
+ * Paraview (Python UI stuff)
+* **Lots of old freeware is now owned by apple...**
+* **Halfway prototype**
+ * Mouse
+ * Keyboard
+* *Tasks for break**
+ * Marcus: Capture signals from Myo
+ * Steve: Key Board
+ * Tamara: Cuba (Jerk), bring rum and cigars
+ * Jordan: Mouse Movement 
+ * Ben: If (secondArmband.aquired()) {work_with_armband();} else { become_ethical();}, look at other potential controls we need
+* **Mouse input to gen**
+ * Scroll up
+ * Scroll down
+ * Left click
+ * No care about left click
+ * Movement
+* **Keyboard**
+ * Arrow keys
+ * v
+* **Myo**
+ * Scrolling is most important
+ * Other things less important
