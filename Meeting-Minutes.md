@@ -75,7 +75,7 @@ Attendance: Ben, Jordan, Marcus, Steve, Tamara
 * **Halfway prototype**
  * Mouse
  * Keyboard
-* *Tasks for break**
+* **Tasks for break**
  * Marcus: Capture signals from Myo
  * Steve: Key Board
  * Tamara: Cuba (Jerk), bring rum and cigars
